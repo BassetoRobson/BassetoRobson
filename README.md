@@ -8,7 +8,7 @@ Eu construo o sistema que resolve isso e o site que traz gente nova.
 </p>
 
 <p align="center">
-<a href="https://wa.me/5545991091695?text=Ol%C3%A1%2C%20Robson!%20Vi%20seu%20perfil%20no%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="imagens/botao.png" alt="Conversar no WhatsApp" height="52"></a>
+<a href="https://wa.me/5545988438097?text=Ol%C3%A1%2C%20Lucas!%20Vi%20o%20perfil%20do%20Robson%20no%20GitHub%20e%20quero%20conversar%20sobre%20um%20projeto."><img src="imagens/botao.png" alt="Conversar no WhatsApp" height="52"></a>
 </p>
 
 ## O que eu posso fazer por você
@@ -65,10 +65,10 @@ Trabalho em dupla com **Lucas Mota**, que cuida da gestão do projeto. Você fal
 <p align="center">Uma mensagem curta já basta para começar.</p>
 
 <p align="center">
-<a href="https://wa.me/5545991091695?text=Ol%C3%A1%2C%20Robson!%20Vi%20seu%20perfil%20no%20GitHub.%20Minha%20empresa%20%C3%A9%3A%20"><img src="imagens/botao.png" alt="Conversar no WhatsApp" height="52"></a>
+<a href="https://wa.me/5545988438097?text=Ol%C3%A1%2C%20Lucas!%20Vi%20o%20perfil%20do%20Robson%20no%20GitHub.%20Minha%20empresa%20%C3%A9%3A%20"><img src="imagens/botao.png" alt="Conversar no WhatsApp" height="52"></a>
 </p>
 
-<p align="center">(45) 99109-1695, Cascavel, PR</p>
+<p align="center">(45) 98843-8097 (Lucas), Cascavel, PR</p>
 
 <details>
 <summary>Para quem é da área: tecnologias e código</summary>
